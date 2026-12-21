@@ -1,0 +1,53 @@
+{
+  "name": "@beenu-solutions/nextjs-seo-aeo-geo-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) toolkit for Next.js App Router — Schema.org @graph, Speakable, HowTo, FAQPage, llms.txt, and AI crawler robots.",
+  "license": "MIT",
+  "author": "Beenu Solutions <info@beenusoft.com> (https://beenusoft.com)",
+  "homepage": "https://github.com/Beenu-Soft-Solution/nextjs-seo-aeo-geo-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Beenu-Soft-Solution/nextjs-seo-aeo-geo-kit.git"
+  },
+  "keywords": [
+    "nextjs",
+    "seo",
+    "aeo",
+    "geo",
+    "llms-txt",
+    "json-ld",
+    "schema-org",
+    "ai-search",
+    "speakable",
+    "typescript",
+    "beenu-solutions"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "pnpm build && node --test dist/tests/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
